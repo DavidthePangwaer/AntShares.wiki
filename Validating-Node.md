@@ -48,13 +48,13 @@
 
 ###How to use
 1. Console Command  
-   `version` show the version of current program
+   `version` show the version of current program  
    `clear` clear screen  
-   `exit` exit program
+   `exit` exit program  
 1. Check node information  
-   `show node` show the addresses and ports of other nodes which being connected to you
-   `show state` show the state of current synchronizing blockchain which 
-1. Wallet Operation 
+   `show node` show the addresses and ports of other nodes which being connected to you  
+   `show state` show the state of current synchronizing blockchain which  
+1. Wallet Operation  
    `create wallet <path>` Create wallet  
    `open wallet <path>` Open wallet  
    `list account` List all accounts in your wallet  
