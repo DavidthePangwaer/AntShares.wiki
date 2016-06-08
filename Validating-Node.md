@@ -11,7 +11,7 @@
   + Compile Miner Project，or just download Miner program package from our website
   + Copy Miner program package to target server
   + Open ports in the firewall：10332,10333,20332,20333
-  + Run Miner.exe Start service  
+  + Run Miner.exe start service  
     `Miner.exe` start a validating node  
     `Miner.exe /rpc` start an validating node with RPC server  
 
@@ -39,23 +39,23 @@
     `bash dotnet-install.sh --version 1.0.0-preview1-002702 --install-dir ~/dotnet`  
     `ln -s ~/dotnet/dotnet /usr/local/bin`
 1. How to install
-  + Compile Miner Project，or just download Miner Miner program package from our website
+  + Compile Miner Project，or just download Miner program package from our website
   + Copy Miner program package to target server
   + Open ports in the firewall：10332,10333,20332,20333
-  + Run Miner.dll Start service  
-    `dotnet Miner.dll` Start a validating node  
-    `dotnet Miner.dll /rpc` Start a validating node with RPC server  
+  + Run Miner.dll start service  
+    `dotnet Miner.dll` start a validating node  
+    `dotnet Miner.dll /rpc` start a validating node with RPC server  
 
 ###How to use
 1. Console Command  
-   `version` Show the version of current program  
-   `clear` Clear screen  
-   `exit` Exit program  
+   `version` show the version of current program  
+   `clear` clear screen  
+   `exit` exit program  
 1. Check node information  
-   `show node` Show the addresses and ports of other nodes which being connected to you  
-   `show state` Show the state of current synchronizing blockchain which  
+   `show node` show the addresses and ports of other nodes which being connected to you  
+   `show state` show the state of current synchronizing blockchain which  
 1. Wallet Operation  
-   `create wallet <path>` Create wallet  
-   `open wallet <path>` Open wallet  
-   `list account` List all accounts in your wallet  
-   `list address` List all contract address in your wallet
+   `create wallet <path>` create wallet  
+   `open wallet <path>` open wallet  
+   `list account` list all accounts in your wallet  
+   `list address` list all contract address in your wallet
