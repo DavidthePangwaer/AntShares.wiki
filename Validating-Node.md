@@ -1,4 +1,4 @@
-### Deploy a validating node on Windows Server
+### Deploy on Windows Server
 1. System Requirements
   + CPU: 2 Core
   + Memory: 4G
@@ -15,7 +15,7 @@
     `Miner.exe` start a validating node
     `Miner.exe /rpc` start an validating node with RPC server
 
-### Deploy a validating node on RedHat/CentOS
+### Deploy on RedHat/CentOS
 1. System Requirements
   + CPU: 2 Core
   + Memory: 4G
