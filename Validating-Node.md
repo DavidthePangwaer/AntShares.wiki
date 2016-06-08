@@ -12,8 +12,8 @@
   + Copy Miner program package to target server
   + Open ports in the firewall：10332,10333,20332,20333
   + Run Miner.exe Start service  
-    `Miner.exe` start a validating node
-    `Miner.exe /rpc` start an validating node with RPC server
+    `Miner.exe` start a validating node  
+    `Miner.exe /rpc` start an validating node with RPC server  
 
 ### Deploy on RedHat/CentOS
 1. System Requirements
@@ -43,17 +43,17 @@
   + Copy Miner program package to target server
   + Open ports in the firewall：10332,10333,20332,20333
   + Run Miner.dll Start service  
-    `dotnet Miner.dll` start a validating node
-    `dotnet Miner.dll /rpc` start a validating node with RPC server
+    `dotnet Miner.dll` Start a validating node  
+    `dotnet Miner.dll /rpc` Start a validating node with RPC server  
 
 ###How to use
 1. Console Command  
-   `version` show the version of current program  
-   `clear` clear screen  
-   `exit` exit program  
+   `version` Show the version of current program  
+   `clear` Clear screen  
+   `exit` Exit program  
 1. Check node information  
-   `show node` show the addresses and ports of other nodes which being connected to you  
-   `show state` show the state of current synchronizing blockchain which  
+   `show node` Show the addresses and ports of other nodes which being connected to you  
+   `show state` Show the state of current synchronizing blockchain which  
 1. Wallet Operation  
    `create wallet <path>` Create wallet  
    `open wallet <path>` Open wallet  
