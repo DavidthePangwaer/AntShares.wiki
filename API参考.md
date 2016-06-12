@@ -9,11 +9,15 @@ RPC服务器启动后，会监听TCP端口，默认端口为10332（测试网络
 命令列表
 -------
 
-|方法|参数|返回值|说明|
-|---|---|---|---|
-|getbestblockhash|_None_|uint256|获取主链中高度最大的区块的散列|
-|getblock|uint256 hash|block|根据指定的散列值，返回对应的区块信息|
-|getblockcount|_None_|uint32|获取主链中区块的数量|
-|getblockhash|uint32 height|uint256|根据指定的索引，返回对应区块的散列值|
-|getrawtransaction|uint256 hash|tx|根据指定的散列值，返回对应的交易信息|
-|sendrawtransaction|string hex|bool|广播交易|
+|方法|参数|说明|
+|---|---|---|
+|getbestblockhash||获取主链中高度最大的区块的散列|
+|getblock|\<hash\>|根据指定的散列值，返回对应的区块信息|
+|getblock|\<index\>|根据指定的索引，返回对应的区块信息|
+|getblockcount||获取主链中区块的数量|
+|getblockhash|\<index\>|根据指定的索引，返回对应区块的散列值|
+|getconnectioncount||获取节点当前的连接数|
+|getrawmempool||获取内存中未确认的交易列表|
+|getrawtransaction|\<txid\> [verbose=0]|根据指定的散列值，返回对应的交易信息|
+|gettxout|\<txid\> \<n\>|根据指定的散列和索引，返回对应的零钱信息|
+|sendrawtransaction|\<hex\>|广播交易|
