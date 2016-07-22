@@ -1,3 +1,6 @@
+**本白皮书正在修订中**
+**This Whitepaper is under revision**
+
 # 目录
 
 **[（一）小蚁概述]()**
@@ -391,11 +394,4 @@ public class Block //区块
     public uint Timestamp; //时间戳
     public uint Bits; //保留字段
     public ulong Nonce; //随机数
-    public UInt160 NextMiner; //下一个区块的记账人
-    public byte[] Script; //签名
-    public Transaction[] Transactions; //交易列表
-}
-  
-一个完整的区块链包含了自创世块以来的所有交易信息，依次执行这些交易就能得到当前的所有资产的归属和状态。
-
-区块链技术的去中心化特点保障了系统的健壮性和安全性；公开数据特点保证了系统的透明性和可审计性；小蚁区块链可以以极低的成本完成传统中心化数据库的等量事务。
+    public UInt160 NextMiner; //下一个区块的
