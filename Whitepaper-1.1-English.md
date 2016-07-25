@@ -43,6 +43,7 @@ Blockchain systems create a chain structure via citing the hash value of the pre
 
 Originally proposed by Nick Szabo in 1993, the concept of Smart Contract had come to existence long before the blockchain. Scripts of bitcoin basically realized the concept of Smart Contract while Ethereum have had great progress from there, creating a more flexible, Turing-Complete Smart Contract platform. Addtionally, Hyperledger also achieved Smart Contract based on a vessel technology (what it calls a chainnode).
 We consider the Smart Contract in a blockchain system is a re-consensus reached on the computation outcome of data input from the basic consensus on the contents, validity, chronological order and historical data.
+
 Apart from the aforementioned consensus, blockchain may integrate technical modules far beyond the distributed-consensus-related, such as the Lightning Network, Side Chain, Cross-Chain Transaction, Stealth Address and Confidential Transaction.
 
 ## **Design Goals**
