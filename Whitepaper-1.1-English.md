@@ -9,6 +9,8 @@ Translation of the Whitepaper V1.1 from Chinese is under way...
 
 * [Design Goals](##)
  * [Replacing Tokens with E-Contracts](###)
+ * [User-Controlled Identity Authentication](###)
+ * [Certainty Bookkeeping without Forks](###)
 
 
 # **I. Antshare in General**
@@ -72,5 +74,31 @@ The mission of the Antshare is about everyone’s digital assets. Bitcoin wants 
 The common practice when it comes to digitalizing assets is tokenizations. That is to say, user may issue s customized token and claims its binding assets. Then, this kind of tokens may be transferred and traded among users just like the bitcoin.
 
 However, tokenization is flawed in terms of the existing laws. The transfer of tokens is much like the transfer of money, that is, the tokens could be transferred from the sender to the receiver with or without the latter’s consent. This kind of transfer is fine with currency, which does not carry obligations, not with assets like stock equities and creditor’s claims that do carry complicated rights and obligations. Thus, the transfer on Antshare is conducted in the form the e-contracts. In most cases, the transfer of assets requires the digital signatures signed with the private keys from both the sender and the receiver. In certain cases, an extra signature from the issuer of the asset is required. Recording transfers of assets on the Antshare is merely an onchain solution of the transfer of offchain assets. There are no new legal relationships that parties could enter into, so unlike the tokenization, flaws in laws are eliminated.
+
+### **User-Controlled Identity Authentication**
+
+Real-world identity information is fundamental to confirm rights on real-world assets. In most circumstances, legally binding contracts require signature with autonyms as well. Users should be able to authenticate with their true identity when required by the parties involved in a trade or by the laws of the jurisdiction of the trade. Meanwhile, the range of publication of such identity information should be user-controlled. Any third party outside of the trade should not be able to acquire such information. Moreover, Identity authentication should be made optional, rather than mandatory. When parties involved in a trade do not require autonyms from the counterparty, users should not bear the hassle.
+
+Antshare employs digital certificate to perform user identity authentication. Users (individuals or institutions) may apply for digital certificates from the certificate authority (CA) to prove the correlation between the identity and the public key controlled. CAs will not be appointed by Antshare, but freely chosen by the parties of a trade. For example, Chinese users may choose any one of the 38 CAs recognized by the MIIT, or choose the company who registered the equity to be the CA, to perform identity authentication and issue the certificate.
+
+Rather than the X.509 digital certificate solution, Antshare employs blockchain to maintain the certificate revocation list and is set to gradually develop a blockchain-based digital certificate and identity authentication solution.
+
+### **Certainty Bookkeeping without Forks**
+
+We consider the existing blockchain consensus mechanisms can be categorized into:  
+a) One Man Bookkeeping and b) Joint Bookkeeping
+
+Blockchains like Bitcoin, Ethereum and BitShares employ the One Man mode. In this mode, a single node, under certain rules (computing power in its possession, stakes, ballots), could perform the bookkeeping of a single block. Other nodes may add new blocks after this block to show their recognition. Adding blocks is like voting on the versions of the history. When a fork takes place, the version of history that received most votes (the longest chain) becomes the consensus.
+
+Transaction confirmation under the One Man mode is actually an expression of probability. For example, the likelihood of a transaction that received 1 confirmation to become the historical consensus is 98%, the ones that received 2 confirmations (1 block added after the block containing the transaction in question) have a 99% consensus probability, while 6 confirmations will make it 99.9999999%. But in theory, even 10,000 confirmations may allow the existence of a minimum probability that everything turns upside down. Blockchains like bitcoin could avoid such an extreme scenario because they basically buried long-past history through adding manual checkpoints.
+
+Should the One Man mode be considered post-event voting (adding blocks) thus to achieve consensus, the Joint mode is about pre-event decision to generate bookkeeping nodes with certainty. No post-event voting, no uncertainty. In a public blockchain, this kind of pre-set decision could be made with an onchain election. The elected bookkeeping nodes may perform joint-signature on every new block generated. That is to say, in the post-event voting scenario, more confirmations, higher the probability, whereas in the pre-event decision mode, confirmation leads to the ideal simultaneous finality of a trade.
+
+In the One Man mode, post-event voting (adding blocks) is about voting on the content of the block, not about the generator of the block, making it suitable for a public blockchain with no identity information. However, in the One Man mode, the finality of a trade is rather weak, making it inappropriate for financial trading. On the other hand, the Joint mode introduces weak trust on the bookkeeping nodes, i.e. to believe that no major (1/3 or more) number of the bookkeeping nodes may gang up and do evil. This requires identity authentication of the controlling parties of the bookkeeping node to some extent, for one thing, to judge on their reputation and technological capacity, for another thing, should the nodes do evil, cryptographic evidence will be available for investigations. This leads to the conclusion that Joint Bookkeeping is suited for public blockchain with identity information or for Consortium/Private blockchains.
+
+The One Man mode is generally recognized with sound usability, i.e. in a world where Internet is segregated into different areas (e.g. the connection from one country to another was completely cut off.), the network will remain resilient. However, this usability is only available to nodes that followed the longest chain. When the segregated Internet comes back in one piece, history observed by the nodes that followed the shorter chain will be rewritten by the longest chain. For nodes that followed the shorter chain, this is some delusional usability that comes with the price of consistency.
+
+We could conclude that the One Man mode chooses Anonymity, and is trust-free on any node. But that comes with the price of consistency and finality. While the Joint mode is advantageous over consistency and finality, it requires nodes to authenticate themselves to achieve a weak trust from other nodes.
+
 
 _to be continued..._
