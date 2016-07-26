@@ -8,9 +8,9 @@ Translation of the Whitepaper V1.1 from Chinese is under way...
  * [The Technological Core of the Blockchain](###)
 
 * [Design Goals](##)
- * [Replacing Tokens with E-Contracts](###)
- * [User-Controlled Identity Authentication](###)
- * [Certainty Bookkeeping without Forks](###)
+ * [Linking the Real-World with Compliance](###)
+ * [Meeting the Demands of Financial Trades](###)
+ * [Highly Scalable Frame Design](###)
 
 
 # **I. Antshare in General**
@@ -69,13 +69,15 @@ Apart from the aforementioned consensus, blockchain may integrate technical modu
 
 The mission of the Antshare is about everyone’s digital assets. Bitcoin wants to create a financial system parallel to the existing ones whereas Antshare is about building a financial system bridging the real-world assets. Meanwhile, the user-base of the Antshare is the great majority of Internet users, not just for Libertarians, Geeks and developers. To reach this goal, Antshare takes a very different underlying design.
 
-### **Replacing Tokens with E-Contracts**
+### **Linking the Real-World with Compliance**
+
+**•Replacing Tokens with E-Contracts**
 
 The common practice when it comes to digitalizing assets is tokenizations. That is to say, user may issue s customized token and claims its binding assets. Then, this kind of tokens may be transferred and traded among users just like the bitcoin.
 
 However, tokenization is flawed in terms of the existing laws. The transfer of tokens is much like the transfer of money, that is, the tokens could be transferred from the sender to the receiver with or without the latter’s consent. This kind of transfer is fine with currency, which does not carry obligations, not with assets like stock equities and creditor’s claims that do carry complicated rights and obligations. Thus, the transfer on Antshare is conducted in the form the e-contracts. In most cases, the transfer of assets requires the digital signatures signed with the private keys from both the sender and the receiver. In certain cases, an extra signature from the issuer of the asset is required. Recording transfers of assets on the Antshare is merely an onchain solution of the transfer of offchain assets. There are no new legal relationships that parties could enter into, so unlike the tokenization, flaws in laws are eliminated.
 
-### **User-Controlled Identity Authentication**
+**•User-Controlled Identity Authentication**
 
 Real-world identity information is fundamental to confirm rights on real-world assets. In most circumstances, legally binding contracts require signature with autonyms as well. Users should be able to authenticate with their true identity when required by the parties involved in a trade or by the laws of the jurisdiction of the trade. Meanwhile, the range of publication of such identity information should be user-controlled. Any third party outside of the trade should not be able to acquire such information. Moreover, Identity authentication should be made optional, rather than mandatory. When parties involved in a trade do not require autonyms from the counterparty, users should not bear the hassle.
 
@@ -83,7 +85,9 @@ Antshare employs digital certificate to perform user identity authentication. Us
 
 Rather than the X.509 digital certificate solution, Antshare employs blockchain to maintain the certificate revocation list and is set to gradually develop a blockchain-based digital certificate and identity authentication solution.
 
-### **Certainty Bookkeeping without Forks**
+### **Meeting the Demands of Financial Trades**
+
+**•Certainty Bookkeeping without Forks**
 
 We consider the existing blockchain consensus mechanisms can be categorized into:  
 a) One Man Bookkeeping and b) Joint Bookkeeping
@@ -99,6 +103,8 @@ In the One Man mode, post-event voting (adding blocks) is about voting on the co
 The One Man mode is generally recognized with sound usability, i.e. in a world where Internet is segregated into different areas (e.g. the connection from one country to another was completely cut off.), the network will remain resilient. However, this usability is only available to nodes that followed the longest chain. When the segregated Internet comes back in one piece, history observed by the nodes that followed the shorter chain will be rewritten by the longest chain. For nodes that followed the shorter chain, this is some delusional usability that comes with the price of consistency.
 
 We could conclude that the One Man mode chooses Anonymity, and is trust-free on any node. But that comes with the price of consistency and finality. While the Joint mode is advantageous over consistency and finality, it requires nodes to authenticate themselves to achieve a weak trust from other nodes.
+
+
 
 
 _to be continued..._
