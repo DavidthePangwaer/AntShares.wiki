@@ -12,6 +12,12 @@ Translation of the Whitepaper V1.1 from Chinese is under way...
  * [Meeting the Demands of Financial Trades](###)
  * [Highly Scalable Frame Design](###)
 
+* [Application Scenarios](##)
+ * [CrowdFunding and Trading of Stock Equities](###)
+ * [ESOP and Cap Table Management](###)
+ * [P2P Financing](###)
+ * [Credit Point Management](###)
+
 
 # **I. Antshare in General**
 
@@ -144,6 +150,38 @@ Parties involved in a superconducting transaction do not need to escrow their as
 
 With the superconducting transaction mechanism, users enjoy absolute control. They can actively launch double-spending attack to avoid the order in question being settled. Exchanges, on the other hand, may blacklist the user as punishment and deterrence.
 
+## **Application Scenarios**
+
+### **CrowdFunding and Trading of Stock Equities**
+
+Though the funding procedure may still be done through multiple crowdfunding platforms, companies could take advantages of the irrevocability of the Antshare Blockchain. They can store public documents concerning the funding onchain. Upon completion of the funding, companies may register the stock equities on Antshare and issue them to the investors, cutting the red tape of documentation and back-office labor. Stock equity on Antshare is an asset with certain liquidity. Users may perform peer-to-peer transactions of these equities through Antshare. Compliant exchanges may be connected to Antshare and provide equity transaction of un-listed companies. With Antshare, start-ups could acquire a market evaluation and liquidity of their equities while the users are granted with an exit mechanism, which is the pain point of stock equity crowdfunding.
+
+Moreover, Antshare is efficient in crowdfunding amount management. During recent years, many countries have come up with laws and regulations over stock equity crowdfunding. These laws and regulations specify the eligibility and investment amount of investors. For example, in the U.S., JOBS Act Title III, effective since April, 2016, specifies that the amount of investment from a single investor may not exceed 100,000 U.S. dollars per year. Antshare can be applied by the regulators for an easy management over these amounts.
+
+### **ESOP and Cap Table Management**
+
+Antshare is ideal for companies that are in need of an employee stock ownership program or cap table management. Certain firms in the U.S. have already adopted centralized service provider like eShares for their digitalized cap table management. However, the flaws of a centralized system are needless to say. For example, eShares is the single point of failure in question: once its server goes down or get hacked, all the equity data of its client companies are endangered.
+
+Blockchain-based Antshare is far more economical and secured than a centralized system. No single point of failure, no FUD for client companies. Also, the Smart Contract functionality of Antshare provides companies with flexible control over equity transfers. Companies may set a limit that stock equities can only be held by designated employee or investor, or set a limit on the proportion of the equities transferrable or tradable. For example, an employee may be limited that only 10% of his/her shares can be traded per year.
+
+For the time being, ESOP solution consultancy firms provide paper-based plans. With Antshare, they can provide a powerful digitalized management solution to their client companies.
+
+### **P2P Financing**
+
+The Antshare Blockchain addresses multiple existing problems with P2P financing platforms, such as the lack of information transparency, insufficient credit investigation and poor liquidity of creditor claims.
+
+For the moment, claim confirmation can only be resorted to the internal data repositories of these P2P financing platforms. In cases of hacking, data loss and platform going bankrupt, creditors can hardly prove their claims. In the 2015-2016 cascades of collapses of Chinese P2P financing platforms, this risk has been fully exposed. Some P2P platform performed exit scams, with their creditors subsequently discovering that the websites have gone dark and themselves in the dilemma of proving their claims.
+
+Moreover, for a P2P platform, the credit control over the debtors is restricted to its own database. For example, a platform sets a 100,000 yuan loan repayment capacity on a debtor through credit investigation. The debtor in question then has a 100,000 yuan cap of fiduciary loan on this particular platform. However, this debtor may borrow from multiple (n) platforms and enters into n*100,000 debts. The general ledger nature of the Antshare allows platforms to share the credit information on a single debtor. This is of the same principle with which crowdfunding platforms uses Antshare to control investment amounts.
+
+Lastly, Antshare-registered claims became transferrable, eligible for mortgages, and even programmable. Claims may circulate beyond a single platform, thus adding liquidity. Long-term claims may subsequently become attractive. Users can be assured to purchase long-term claims with high interest rates without worrying about emergency monetization. With Antshare’s trading function, long-term bonds can be monetized under discount or mortgaged.
+Additionally, companies that utilized Antshare for their equity management can mortgage their equities to issue their own company bonds.
+
+### **Credit Point Management**
+
+Airlines, telecom operators, banks and hotels have already been issuing their own credit points. Issuing credit points to customers is a nice way to retain them and encourage repeated consumption.
+
+However, the databases of these issuing bodies are information silos. Company A cannot acquire information on Company B’s issuance, making the credit points of A and B impossible to interoperate. But credit points issued on the Antshare Blockchain can be openly, transparently and confidently checked by anyone. This shall contain the issuer’s spamming incentives. Users’ transaction demands and market makers’ profit-seeking will forge a new market of multiple kinds of credit points, activating a large sum of sleeping points.
 
 
 _to be continued..._
