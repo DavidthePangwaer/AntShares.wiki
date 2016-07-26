@@ -67,7 +67,7 @@ Apart from the aforementioned consensus, blockchain may integrate technical modu
 
 ## **Design Goals**
 
-The mission of the Antshare is about everyone’s digital assets. Bitcoin wants to create a financial system parallel to the existing ones whereas Antshare is about building a financial system bridging the real-world assets. Meanwhile, the user-base of the Antshare is the great majority of Internet users, not just for Libertarians, Geeks and developers. To reach this goal, Antshare takes a very different underlying design.
+The mission of the Antshare is about _digital assets for everyone_. Bitcoin wants to create a financial system parallel to the existing ones whereas Antshare is about building a financial system bridging the real-world assets. Meanwhile, the user-base of the Antshare is the great majority of Internet users, not just for Libertarians, Geeks and developers. To reach this goal, Antshare takes a very different underlying design.
 
 ### **Linking the Real-World with Compliance**
 
@@ -116,7 +116,7 @@ Nakamoto had a flat design of bitcoin. All nodes take part to update the ledger 
 
 Moreover, several dozens of Gigabytes of historical data of bitcoin in the past 7 years have become a storage burden. Ordinary users are no longer willing to run a full node that stores all the historical data; rather, they have turned to web wallets, off-chain wallets, etc. Though advocates call for more full nodes, its number is now on a constant decrease.
 
-With Antshare, our design goal is to have a clear division of the system’s workload. Bookkeeping nodes are at the center of the Antshare Blockchain. They are trusted by the holders of AntShares in reaching consensus and generating new blocks. Full nodes are critical participants of the Antshare network. They are run by service providers to store complete historical data and detect and relay transactions. Ordinary users run light nodes or simply access the network with their client. An ordinary user may access service providers in the Antshare eco-system via a web-browser or a mobile App to synchronize and store data that are only relevant to the user in question. The Antshare Blockchain adopts the weak-trust-based Joint Bookkeeping mode, that is to say, digital signatures of the bookkeeping nodes are included in blocks. Users do not have to download full historical data to verify the current block. We consider this conducive to our mission, for everyone’s digital assets.
+With Antshare, our design goal is to have a clear division of the system’s workload. Bookkeeping nodes are at the center of the Antshare Blockchain. They are trusted by the holders of AntShares in reaching consensus and generating new blocks. Full nodes are critical participants of the Antshare network. They are run by service providers to store complete historical data and detect and relay transactions. Ordinary users run light nodes or simply access the network with their client. An ordinary user may access service providers in the Antshare eco-system via a web-browser or a mobile App to synchronize and store data that are only relevant to the user in question. The Antshare Blockchain adopts the weak-trust-based Joint Bookkeeping mode, that is to say, digital signatures of the bookkeeping nodes are included in blocks. Users do not have to download full historical data to verify the current block. We consider this conducive to our mission, _digital assets for everyone_.
 
 ### **Highly Scalable Frame Design**
 
@@ -133,10 +133,12 @@ Meanwhile, Antshare adopts a pluggable modular design. Users may employ their ow
 A hierarchical design is indispensable to support sound scalability while maintaining multiple types of assets and transactions. Yet it is missing in blockchains with decentralized exchanges like Ripple, BitShare and NXT. These blockchains perform order-book-keeping and order-matching by themselves, with bids, cancels and matching operations all recorded onchain. This design is flawed as follows:
 
 •Bids and cancels wait for block confirmation, resulting in high latency and poor user experience
+
 •Miner fees are required for bids and cancels, with excessive storage and bandwidth consumption
+
 •Chronological order of transactions is critical. However, placing the order-book-keeping and order-matching records on the underlying layer of the blockchain empowers bookkeeping nodes with greater privilege. The empowered nodes could rank orders based on their preference, granting them front-running capability.
 
-Though onchain asset exchange is supported by Antshare, the Antshare Blockchain itself does not provide functions like order-book-keeping and order-matching. It performs merely the execution and clearing&settlement of the trades. Our hierarchical design places the order-book-keeping and order-matching functions on the second layer while achieving the full trading capacity through a mechanism called superconducting transaction.
+Though onchain asset exchange is supported by Antshare, the Antshare Blockchain itself does not provide functions like order-book-keeping and order-matching. It performs merely the execution and clearing&settlement of the trades. Our hierarchical design places the order-book-keeping and order-matching functions on the second layer while achieving the full trading capacity through a mechanism called _superconducting transaction_.
 
 Parties involved in a superconducting transaction do not need to escrow their assets through a middleman (traditional exchange). Users send private-key-signed orders to the exchange while the latter completes the order-matching, then broadcast it onchain, then the clearing&settlement. Assets, all along the way, are within the control of the users, eliminating the moral risks of traditional exchanges. With the superconducting mechanism, exchanges perform merely the order-matching.
 
